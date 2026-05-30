@@ -1,2 +1,2 @@
-# halss
-halss
+# kurspython
+##informacje o repo
